@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumatoria de 1 hasta n</title>
+</head>
+<body>
+    <h1>Sumatoria de 1 hasta n</h1>          <!-- Aquí se crea la etiqueta h1 -->
+    <label for="numero">Hasta qué número quieres sumar:</label>
+    <input id="numero" type="number" />       <!-- Aquí se crea la etiqueta label -->
+    <button onclick="calcularsumatoria()">Calcular</button>
+    <div id="resultado"></div>               <!-- Aquí se crea la etiqueta div -->
+
+    <script>
+        function calcularsumatoria() {
+            const numero = Number(document.getElementById("numero").value);     // Aquí se crea la variable numero
+            let sumatoria = 0;  // Aquí se crea la variable sumatoria
+
+            for (let i = 1; i <= numero; i++) {     // Aquí se crea la variable i
+                sumatoria += i;
+            }
+
+            document.getElementById("resultado").innerText =                // Aquí se crea la variable resultado
+                "La sumatoria de 1 hasta " + numero + " es: " + sumatoria;
+                resultado.style.color = "red";     // Aquí se crea la acción style
+        }
+    </script>
+</body>
+</html>

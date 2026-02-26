@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>El factorial de un número</h1>  <!-- Aquí se crea la etiqueta h1 -->
+    <label for="numero">Ingrese un número:</label>  <!-- Aquí se crea la etiqueta label -->
+    <input id="numero" type="number" input/>
+    <button onclick="calcularfactorial()">Calcular</button>
+    <div id="resultado"></div>      <!-- Aquí se crea la etiqueta div -->
+
+    <script>
+        function calcularfactorial() {  // Aquí se crea la función calcularfactorial
+            const numero = Number(document.getElementById("numero").value);   // Aquí se crea la variable numero
+            let factorial = 1;  // Aquí se crea la variable factorial
+
+            for (let i = 1; i <= numero; i++) {  // Aquí se crea la variable i
+                factorial *= i;
+            }
+
+            document.getElementById("resultado").innerText =  // Aquí se crea la variable resultado
+                "El factorial de " + numero + " es: " + factorial;
+                resultado.style.color = "red";     // Aquí se crea la acción style
+        }
+    </script>
+</body>
+</html>

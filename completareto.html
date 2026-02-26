@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Serie Numérica</title>
+</head>
+<body>
+
+    <h1>Serie numérica</h1>          <!-- Aquí se crea la etiqueta h1 -->
+    <label>Ingresa un número entero positivo:</label>          <!-- Aquí se crea la etiqueta label -->
+    <input type="number" id="n">          <!-- Aquí se crea la etiqueta input -->
+    <button onclick="calcular()">Calcular</button>
+    <div id="resultado"></div>               <!-- Aquí se crea la etiqueta div -->
+    <script>
+        function calcular() {
+
+            const valor = document.getElementById("n").value;     // Aquí se crea la variable valor
+            const numero = Number(valor);     // Aquí se crea la variable numero
+            const resultado = document.getElementById("resultado").innerHTML = "";     // Aquí se crea la variable resultado
+            let tipo = esParoImpar(numero);     // Aquí se crea la variable tipo
+
+            if (valor === "" || numero <= 0 || numero % 1 !== 0) {     // Aquí se crea la condición if
+            document.getElementById("resultado").innerHTML = "Ingresa un valor valido";     // Aquí se crea la acción if
+                return;
+            }
+            let suma = 0;       // Aquí se crea la variable suma
+            let lista = "";     // Aquí se crea la variable lista
+            for (let i = 1; i <= numero; i++) {     // Aquí se crea la variable i
+                lista = lista + i + " ";         // Aquí se crea la acción for
+                suma = suma + i;
+            }
+            function esParoImpar(numero) {      // Aquí se crea la función esParoImpar
+            if (numero % 2 === 0) {     // Aquí se crea la condición if
+                return "Par";     // Aquí se crea la acción if
+            } else {
+                return "Impar";         // Aquí se crea la acción else
+            }
+       }
+        document.getElementById("resultado").innerHTML = "Números del 1 al " + numero + ":<br>" + lista + "<br><br>" + "Suma total: " + suma + "<br>" + "El número es: " + tipo;
+        resultado.style.color = "red";     // Aquí se crea la acción style
+        }
+    </script>
+
+</body>
+</html>
